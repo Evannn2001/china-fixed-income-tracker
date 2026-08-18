@@ -19,6 +19,7 @@
 
 ## 已完成
 
+- [x] 将首版项目安全推送至 `codex/initial-public-release`，并创建草稿 PR #1。
 - [x] 创建公开 GitHub 仓库 `Evannn2001/china-fixed-income-tracker` 并绑定本地 `origin`。
 - [x] 为公开 GitHub 仓库补充安全忽略规则，排除 AlphaPai API key、本地文章正文、连接配置产物和带个人元数据的原始 Excel。
 - [x] 在 Notion 创建“中国固收卖方公众号文章”数据库，用于保存六周文章归档的可检索元数据索引。
@@ -63,6 +64,7 @@
 
 ### 2026-08-18
 
+- 将 43 个安全文件提交并推送至 `codex/initial-public-release`，提交为 `8d03c50`；创建面向 `main` 的草稿 PR #1：`https://github.com/Evannn2001/china-fixed-income-tracker/pull/1`。
 - 在 GitHub 账号 `Evannn2001` 下创建公开仓库 `china-fixed-income-tracker`，并绑定为本地 Git 远端 `origin`。
 - 发布公开 GitHub 仓库前完成敏感信息检查；确认真实 AlphaPai API key 位于本地 `config.json`，并将该文件、`data/articles/` 与 `output/` 加入 `.gitignore`，避免密钥、文章全文及本地连接产物进入版本历史。
 - 检查原始 Excel 文档属性，发现包含本机用户名元数据；由于公开清单已整理为 `accounts.md`，将 `*.xlsx` 加入 `.gitignore`，避免个人标识进入公开仓库。
