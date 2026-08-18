@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+.agents/skills/alphapai-research/config.json
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local research corpus and generated connection metadata are not public artifacts.
+data/articles/
+output/
+
+# The source workbook contains local document-author metadata; accounts.md is public.
+*.xlsx
+
+# The source workbook contains local document-author metadata; accounts.md is public.
+*.xlsx
